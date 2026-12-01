@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Claudette Privacy Policy (draft) | YGIAGAM</title>
+  <meta name="description" content="Draft privacy policy for Claudette, a Wear OS voice assistant.">
+  <meta property="og:title" content="Claudette Privacy Policy (draft) | YGIAGAM">
+  <meta property="og:description" content="Draft privacy policy for Claudette, a Wear OS voice assistant.">
+  <meta name="theme-color" content="#020a0f">
+  <link rel="icon" href="img/logo/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="img/logo/favicon-16.png" sizes="16x16" type="image/png">
+  <link rel="apple-touch-icon" href="img/logo/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-scan" aria-hidden="true"></div>
+  <div class="bg-sweep" aria-hidden="true"></div>
+  <div class="hud-corners" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+  <div class="hud-readout tl" aria-hidden="true">YGIAGAM // SYS 01<br><span data-clock>T --:--:--</span></div>
+  <div class="hud-readout br" aria-hidden="true">PRESSLEY TECHNICAL SOLUTIONS<br>CORE STABLE · 100%</div>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="brand" href="index.html" aria-label="YGIAGAM home">
+        <img src="img/logo/logo-88.png" alt="" width="44" height="44">
+        <span><b>YGIAGAM</b><small>APPS · WATCH FACES · BUILDS</small></span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">MENU ≡</button>
+      <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="reactor-watch.html">Reactor Watch</a>
+      <a href="pc-tower.html">PC Tower</a>
+      <a href="monster-box.html">Monster Box</a>
+      <a href="claudette.html" aria-current="page">Claudette</a>
+      <a href="about.html">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="prose" style="padding-top:48px;margin-top:0">
+      <p class="kicker">Claudette // Privacy</p>
+      <h1 class="glow" style="font-size:clamp(36px,5vw,56px)">Claudette Privacy Policy</h1>
+      <div class="draft-banner">DRAFT — NOT YET IN EFFECT. Checked against the app's code; the effective date will be set when Claudette is released.</div>
+      <p class="meta">Effective date: <mark class="check">CHECK: set on release</mark><br>Developer: YGIAGAM<br>Contact: <a href="mailto:jmp.pts@gmail.com">jmp.pts@gmail.com</a></p>
+      <p>This policy covers Claudette (Claudette Lite), a voice assistant app for Wear OS.</p>
+
+      <h2>How Claudette works</h2>
+      <p>Claudette answers your spoken questions using Claude, an AI model from Anthropic. You supply your own Anthropic API key. YGIAGAM does not operate a server for Claudette and does not receive your questions, Claudette’s answers, or your key. The only server the app talks to is <span class="mono">api.anthropic.com</span>, over HTTPS.</p>
+
+      <h2>Your voice</h2>
+      <p>Speech recognition runs offline on your watch. The microphone feeds audio straight into the on-watch speech recognizer, and only the recognized text comes out. Audio is never written to a file or sent anywhere.</p>
+      <p>Simple small talk, such as “good morning” or “thank you,” is answered on the watch without contacting Claude. Other questions are sent to Anthropic as text so Claude can answer. Claudette’s answers are spoken with your watch’s built-in text-to-speech.</p>
+
+      <h2>What is sent to Anthropic</h2>
+      <p>Each request goes over HTTPS to <span class="mono">api.anthropic.com</span> using your API key. A request can include:</p>
+      <ul>
+        <li>The text of your question.</li>
+        <li>Recent conversation turns, so Claude can follow the conversation (10 turns by default; adjustable in settings). This includes small-talk exchanges answered on the watch, which are sent along with your next question.</li>
+        <li>Claudette’s current spot in her room and the list of moves she can make, as part of the instructions to Claude.</li>
+        <li>Notes about Claudette’s room that you asked her to remember, only when your question is about the room and they haven’t already been sent in the current conversation.</li>
+        <li>If “Use my location” is on: your city, region, country and time zone, used by Anthropic’s web search for weather and local questions. Exact coordinates are never sent.</li>
+      </ul>
+      <p>Web searches are carried out by Anthropic’s web search tool on Anthropic’s side. Anthropic handles this data under your API account and the <a href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener">Anthropic Privacy Policy</a> and its commercial terms.</p>
+
+      <h2>Location</h2>
+      <p>“Use my location” is off by default. When you turn it on, the watch turns your location into a place name using the Android geocoder, which may contact Google’s services. Only your city, region, country and time zone are sent to Anthropic, never exact coordinates.</p>
+
+      <h2>Health data</h2>
+      <p>Health information is read and answered entirely on the watch and is never included in anything sent to Claude or Anthropic. This covers pulse and vitals, and Health Connect data including steps, sleep, exercise, heart rate variability (HRV), temperature, blood oxygen (SpO2), breathing rate and calories. Timers are handed to your watch’s own clock app.</p>
+
+      <h2>Your API key</h2>
+      <p>Your Anthropic API key is stored encrypted using the Android Keystore. It is never written to logs or shown in full on screen.</p>
+
+      <h2>Storage on your watch</h2>
+      <p>Claudette saves the following on your watch, all encrypted, with Android backup turned off:</p>
+      <ul>
+        <li>Room notes you asked Claudette to remember. Say “you don’t need to remember that” to remove one.</li>
+        <li>Settings such as model choice and answer length, and usage totals.</li>
+        <li>Your city, if you turned on “Use my location.”</li>
+        <li>Your API key.</li>
+      </ul>
+      <p>The app also stores its copy of the offline speech model. Conversation history is never saved to storage: it exists only while the app is running, and closing the app or using “Clear conversation” wipes it. Your speech, Claudette’s answers and API error details are not written to the system log.</p>
+
+      <h2>What Claudette doesn’t do</h2>
+      <ul>
+        <li>No accounts, ads, analytics or tracking. The app’s code libraries are limited to Wear OS and AndroidX basics, Material, Vosk speech recognition, encryption, the Filament 3D engine and Health Connect.</li>
+        <li>No camera or storage permissions, and no files are sent anywhere.</li>
+        <li>Claude gets no tools on the watch. It can only reply with text; it can’t read files, run commands or post anything.</li>
+        <li>Claudette never changes your watch’s volume.</li>
+        <li>YGIAGAM does not sell or share your information.</li>
+      </ul>
+
+      <h2>Your choices</h2>
+      <ul>
+        <li>Leave “Use my location” off, or turn it off at any time.</li>
+        <li>Clear the conversation from settings, or close the app.</li>
+        <li>Revoke the microphone, location or Health Connect permissions in your watch’s settings.</li>
+        <li>Uninstall Claudette to remove everything it stored on the watch.</li>
+        <li>Manage or delete your API key and usage in the Anthropic Console.</li>
+      </ul>
+
+      <h2>Open source</h2>
+      <p>Claudette is a fork of ThinkOffApp/ClawWatch and is licensed under the GNU Affero General Public License v3.0.</p>
+
+      <h2>Support communications</h2>
+      <p>If you contact jmp.pts@gmail.com, your email address, message, and attachments will be used to respond to your request. Please don’t send your API key or health information.</p>
+
+      <h2>Changes to this policy</h2>
+      <p>Updates will be posted on this page with a revised effective date.</p>
+
+      <h2>Contact</h2>
+      <p>For privacy questions, contact YGIAGAM at <a href="mailto:jmp.pts@gmail.com">jmp.pts@gmail.com</a>.</p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="inner">
+      <div>
+        <b>YGIAGAM</b>
+        Independent apps, watch faces and hands-on builds by Pressley Technical Solutions.
+        <div class="sys" style="margin-top:10px"><span class="dot"></span> ALL SYSTEMS NOMINAL</div>
+      </div>
+      <div>
+        <b>Projects</b>
+        <a href="reactor-watch.html">Reactor Watch</a><br>
+        <a href="pc-tower.html">PC Tower</a><br>
+        <a href="monster-box.html">Monster Box</a><br>
+        <a href="claudette.html">Claudette</a>
+      </div>
+      <div>
+        <b>Comms</b>
+        <a href="mailto:jmp.pts@gmail.com">jmp.pts@gmail.com</a><br>
+        <a href="privacy-reactor-watch.html">Reactor Watch privacy</a><br>
+        <a href="privacy-claudette.html">Claudette privacy (draft)</a><br>
+        <a href="about.html">About YGIAGAM</a>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>

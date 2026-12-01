@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Claudette — a voice assistant on your watch | YGIAGAM</title>
+  <meta name="description" content="Claudette: a Wear OS voice assistant who lives in a 3D room on your watch and answers with Claude.">
+  <meta property="og:title" content="Claudette — a voice assistant on your watch | YGIAGAM">
+  <meta property="og:description" content="Claudette: a Wear OS voice assistant who lives in a 3D room on your watch and answers with Claude.">
+  <meta name="theme-color" content="#020a0f">
+  <link rel="icon" href="img/logo/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="img/logo/favicon-16.png" sizes="16x16" type="image/png">
+  <link rel="apple-touch-icon" href="img/logo/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body class="theme-claudette">
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-scan" aria-hidden="true"></div>
+  <div class="bg-sweep" aria-hidden="true"></div>
+  <div class="hud-corners" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+  <div class="hud-readout tl" aria-hidden="true">YGIAGAM // SYS 01<br><span data-clock>T --:--:--</span></div>
+  <div class="hud-readout br" aria-hidden="true">PRESSLEY TECHNICAL SOLUTIONS<br>CORE STABLE · 100%</div>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="brand" href="index.html" aria-label="YGIAGAM home">
+        <img src="img/logo/logo-88.png" alt="" width="44" height="44">
+        <span><b>YGIAGAM</b><small>APPS · WATCH FACES · BUILDS</small></span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">MENU ≡</button>
+      <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="reactor-watch.html">Reactor Watch</a>
+      <a href="pc-tower.html">PC Tower</a>
+      <a href="monster-box.html">Monster Box</a>
+      <a href="claudette.html" aria-current="page">Claudette</a>
+      <a href="about.html">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="page-hero">
+      <div>
+        <img class="icon" src="assets/svg/icon-claudette.svg" alt="">
+        <p class="kicker">Comms // Assistant <span class="badge dev" style="margin-left:10px">In development</span></p>
+        <h1 class="visually-hidden">Claudette</h1>
+        <svg class="claudette-logo" viewBox="0 0 380 80" role="img" aria-label="Claudette">
+          <g transform="translate(0 4) scale(0.4286)"><path d="M122 54 A46 46 0 1 0 122 114" fill="none" stroke="#3fd6e8" stroke-width="14" stroke-linecap="round"/><circle cx="128" cy="84" r="11" fill="#e3965a"/></g>
+          <text x="68" y="59" font-family="Rajdhani, sans-serif" font-weight="700" font-size="58" letter-spacing="2.3" fill="#d8f6fb">LAUDETTE</text>
+        </svg>
+        <p class="tagline">She lives on your wrist.</p>
+        <p class="lede">A voice assistant for Wear OS who lives in a little 3D room on your watch. Tap and speak, and Claudette answers out loud using Claude from Anthropic.</p>
+        <div class="btns">
+          <a class="btn" href="#features">▸ What she does</a>
+          <a class="btn alt" href="privacy-claudette.html">Privacy policy (draft)</a>
+        </div>
+      </div>
+      <div class="media watch-hero"><img src="img/claudette/watch.webp" alt="Claudette shown on a smartwatch face, standing by her desk" width="400" height="400"></div>
+    </section>
+
+    <section id="features">
+      <p class="kicker">Personality // Features</p>
+      <div class="features">
+  <div class="panel feature reveal"><span class="num">01 //</span><h3>Listens &amp; answers</h3><p>Speech recognition runs offline on the watch. Answers are spoken with the watch’s own text-to-speech.</p></div>
+  <div class="panel feature reveal"><span class="num">02 //</span><h3>Looks things up</h3><p>Questions that need current info, like the weather where you are, go through Anthropic’s web search.</p></div>
+  <div class="panel feature reveal"><span class="num">03 //</span><h3>Lives in her room</h3><p>A real-time 3D room with day and night lighting. She walks around the furniture, sits on the couch, goes to bed at night and wanders when idle.</p></div>
+  <div class="panel feature reveal"><span class="num">04 //</span><h3>Goes where you say</h3><p>Ask her to go to the fridge or take a step back and she will. She can step out through the shoji doors and come back in.</p></div>
+  <div class="panel feature reveal"><span class="num">05 //</span><h3>Remembers her room</h3><p>Tell her about her room and say “write that down.” Say “you don’t need to remember that” and she forgets it.</p></div>
+  <div class="panel feature reveal"><span class="num">06 //</span><h3>Health stays local</h3><p>Timers, pulse and vitals are read and spoken on the watch and never sent to Claude.</p></div>
+</div>
+    </section>
+
+    <section>
+      <p class="kicker">Visual // Her room</p>
+      <h2>Meet Claudette</h2>
+      <div class="gallery duo">
+  <button type="button"><img src="img/claudette/desk.webp" alt="Claudette standing by her desk in her 3D room" loading="lazy"><figcaption>At her desk</figcaption></button>
+  <button type="button"><img src="img/claudette/closeup.webp" alt="Close-up of Claudette" loading="lazy"><figcaption>Close-up</figcaption></button>
+</div>
+    </section>
+
+    <section>
+      <div class="split">
+        <div class="panel reveal">
+          <span class="panel-label">Spec sheet</span>
+          <dl class="specs"><div><dt>Platform</dt><dd>Wear OS 3+</dd></div><div><dt>Built on</dt><dd>Galaxy Watch9</dd></div><div><dt>Speech in</dt><dd>Vosk · offline</dd></div><div><dt>3D engine</dt><dd>Google Filament</dd></div><div><dt>Brain</dt><dd>Claude API</dd></div><div><dt>Models</dt><dd>Opus / Sonnet / Haiku</dd></div></dl>
+        </div>
+        <div class="panel reveal">
+          <span class="panel-label">Status // Build log</span>
+          <ul class="hud">
+            <li>Talking to Claudette on the watch: working</li>
+            <li>Room layout and navigation around furniture</li>
+            <li>Walking, sitting and lying-down animations</li>
+            <li>Personal build, not on Google Play</li>
+          </ul>
+          <p class="note" style="margin-top:16px">Claudette is a fork of <a href="https://github.com/ThinkOffApp/ClawWatch" target="_blank" rel="noopener">ThinkOffApp/ClawWatch</a> by ThinkOff / Petrus Pennanen, licensed under AGPL-3.0. Thanks to them for the original app.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="inner">
+      <div>
+        <b>YGIAGAM</b>
+        Independent apps, watch faces and hands-on builds by Pressley Technical Solutions.
+        <div class="sys" style="margin-top:10px"><span class="dot"></span> ALL SYSTEMS NOMINAL</div>
+      </div>
+      <div>
+        <b>Projects</b>
+        <a href="reactor-watch.html">Reactor Watch</a><br>
+        <a href="pc-tower.html">PC Tower</a><br>
+        <a href="monster-box.html">Monster Box</a><br>
+        <a href="claudette.html">Claudette</a>
+      </div>
+      <div>
+        <b>Comms</b>
+        <a href="mailto:jmp.pts@gmail.com">jmp.pts@gmail.com</a><br>
+        <a href="privacy-reactor-watch.html">Reactor Watch privacy</a><br>
+        <a href="privacy-claudette.html">Claudette privacy (draft)</a><br>
+        <a href="about.html">About YGIAGAM</a>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>

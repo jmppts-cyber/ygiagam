@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>YGIAGAM — Apps, watch faces &amp; builds</title>
+  <meta name="description" content="Original apps, watch faces, games and hands-on builds by YGIAGAM, a Pressley Technical Solutions venture.">
+  <meta property="og:title" content="YGIAGAM — Apps, watch faces &amp; builds">
+  <meta property="og:description" content="Original apps, watch faces, games and hands-on builds by YGIAGAM, a Pressley Technical Solutions venture.">
+  <meta name="theme-color" content="#020a0f">
+  <link rel="icon" href="img/logo/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="img/logo/favicon-16.png" sizes="16x16" type="image/png">
+  <link rel="apple-touch-icon" href="img/logo/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-scan" aria-hidden="true"></div>
+  <div class="bg-sweep" aria-hidden="true"></div>
+  <div class="hud-corners" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+  <div class="hud-readout tl" aria-hidden="true">YGIAGAM // SYS 01<br><span data-clock>T --:--:--</span></div>
+  <div class="hud-readout br" aria-hidden="true">PRESSLEY TECHNICAL SOLUTIONS<br>CORE STABLE · 100%</div>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="brand" href="index.html" aria-label="YGIAGAM home">
+        <img src="img/logo/logo-88.png" alt="" width="44" height="44">
+        <span><b>YGIAGAM</b><small>APPS · WATCH FACES · BUILDS</small></span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">MENU ≡</button>
+      <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="reactor-watch.html">Reactor Watch</a>
+      <a href="pc-tower.html">PC Tower</a>
+      <a href="monster-box.html">Monster Box</a>
+      <a href="claudette.html">Claudette</a>
+      <a href="about.html">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <img class="hero-rings" src="assets/svg/hud-rings.svg" alt="" aria-hidden="true">
+      <div class="hero-copy">
+        <div class="status"><span class="dot"></span> Reactor online</div>
+        <h1><span class="glow">YGIAGAM</span><span class="sub">Apps · Watch faces · Builds</span></h1>
+        <p class="lede">Original apps, games and hands-on builds that start with one question: <span class="copper">“Wouldn’t it be cool if this existed?”</span> Explore each project for its details, files and guides.</p>
+        <div class="btns">
+          <a class="btn" href="#projects">▸ View projects</a>
+          <a class="btn alt" href="about.html">About YGIAGAM</a>
+        </div>
+      </div>
+      <div class="hero-cart" data-cart-wire>
+        <canvas role="img" aria-label="Spinning wireframe game cartridge with a glowing cyan Y"></canvas>
+      </div>
+    </section>
+
+    <section id="projects">
+      <p class="kicker">Projects // Apps &amp; builds</p>
+      <h2>Active projects</h2>
+      <div class="cards">
+        <a class="panel card reveal" href="reactor-watch.html">
+          <div class="thumb"><img src="img/reactor/promo.webp" alt="Reactor Watch promo image"></div>
+          <div class="card-head"><img src="assets/svg/icon-reactor.svg" alt=""><div><h3>Reactor Watch</h3><span class="tag">Wear OS watch face</span></div><span class="badge dev">In dev</span></div>
+          <p>An animated reactor watch face with a live compass, computer voice prompts and a holographic notification inbox.</p>
+          <span class="go">Open file ▸</span>
+        </a>
+        <a class="panel card reveal" href="pc-tower.html">
+          <div class="thumb"><img src="img/pctower/board-top.webp" alt="PC Tower board unfolded, top view"></div>
+          <div class="card-head"><img src="assets/svg/icon-pctower.svg" alt=""><div><h3>PC Tower</h3><span class="tag">3D-printed board game</span></div><span class="badge free">MakerWorld</span></div>
+          <p>A foldable PC-case board game. Race through a hardware city, grab the PSU, GPU and CPU, and bring them home.</p>
+          <span class="go">Open file ▸</span>
+        </a>
+        <a class="panel card reveal" href="monster-box.html">
+          <div class="thumb"><img src="img/monsterbox/hero-roadmap.webp" alt="Monster Box roadmap screen"></div>
+          <div class="card-head"><img src="assets/svg/icon-monsterbox.svg" alt=""><div><h3>Monster Box</h3><span class="tag">Summoners War helper</span></div><span class="badge free">Free</span></div>
+          <p>A rune optimizer and account manager that runs in your browser. Nothing is uploaded; your data stays on your machine.</p>
+          <span class="go">Open file ▸</span>
+        </a>
+        <a class="panel card reveal" href="claudette.html">
+          <div class="thumb"><img src="img/claudette/desk.webp" alt="Claudette standing by her desk in her 3D room" style="object-position:center 35%"></div>
+          <div class="card-head"><img src="assets/svg/icon-claudette.svg" alt=""><div><h3>Claudette</h3><span class="tag">Wear OS voice assistant</span></div><span class="badge dev">In dev</span></div>
+          <p>A voice assistant who lives in a little 3D room on your watch. Tap, speak, and she answers out loud.</p>
+          <span class="go">Open file ▸</span>
+        </a>
+      </div>
+    </section>
+
+    <section>
+      <p class="kicker">Process // How projects get built</p>
+      <div class="panel reveal">
+        <div class="flow">
+          <div class="stage"><span class="ico">?</span><b>Question</b><span>Wouldn’t it be cool if…</span></div>
+          <div class="stage"><span class="ico">⚙</span><b>Build</b><span>Code, CAD, print, wire</span></div>
+          <div class="stage"><span class="ico">◎</span><b>Test</b><span>On the wrist, on the table</span></div>
+          <div class="stage"><span class="ico">▲</span><b>Refine &amp; share</b><span>Until it’s useful</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="panel reveal" style="text-align:center;padding:40px 26px">
+        <span class="panel-label">Open channel</span>
+        <h2>Questions, bugs or ideas?</h2>
+        <p class="lede" style="margin:0 auto 6px">Send a transmission. Bug reports and project ideas welcome.</p>
+        <div class="btns" style="justify-content:center"><a class="btn" href="mailto:jmp.pts@gmail.com">▸ jmp.pts@gmail.com</a></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="inner">
+      <div>
+        <b>YGIAGAM</b>
+        Independent apps, watch faces and hands-on builds by Pressley Technical Solutions.
+        <div class="sys" style="margin-top:10px"><span class="dot"></span> ALL SYSTEMS NOMINAL</div>
+      </div>
+      <div>
+        <b>Projects</b>
+        <a href="reactor-watch.html">Reactor Watch</a><br>
+        <a href="pc-tower.html">PC Tower</a><br>
+        <a href="monster-box.html">Monster Box</a><br>
+        <a href="claudette.html">Claudette</a>
+      </div>
+      <div>
+        <b>Comms</b>
+        <a href="mailto:jmp.pts@gmail.com">jmp.pts@gmail.com</a><br>
+        <a href="privacy-reactor-watch.html">Reactor Watch privacy</a><br>
+        <a href="privacy-claudette.html">Claudette privacy (draft)</a><br>
+        <a href="about.html">About YGIAGAM</a>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/site.js"></script>
+  <script src="assets/js/cart-wire.js"></script>
+</body>
+</html>
