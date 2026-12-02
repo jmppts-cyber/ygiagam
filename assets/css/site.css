@@ -401,3 +401,27 @@ mark.check { background: rgba(227,150,90,.22); color: var(--copper); padding: 0 
 /* ---------- Idloodle ---------- */
 .idl-shot { justify-self: center; width: min(420px, 100%); }
 .mb-logo { display: block; width: min(420px, 100%); height: auto; margin: 4px 0 14px -8px; }
+
+/* ---------- Echo ---------- */
+.echo-hero { justify-self: center; width: min(480px, 100%); }
+.echo-hero img { width: 100%; filter: drop-shadow(0 0 24px rgba(63,214,232,.25)); }
+.echo-thumb { background: #03121a; display: grid; place-items: center; }
+.echo-thumb img { object-fit: contain !important; padding: 10px; }
+.echo-thumb::after { display: none; }
+.echo-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; align-items: stretch; }
+.echo-panel.wide { grid-column: 1 / -1; }
+.echo-panel p, .echo-panel li { color: var(--muted); font-size: 18px; }
+.echo-panel b { color: var(--text); }
+.echo-panel p:last-child { margin-bottom: 0; }
+ol.hud-ol { margin: 0 0 14px; padding-left: 0; list-style: none; counter-reset: n; }
+ol.hud-ol li { counter-increment: n; position: relative; padding: 7px 0 7px 38px; border-bottom: 1px solid rgba(63,214,232,.1); }
+ol.hud-ol li::before { content: counter(n, decimal-leading-zero); position: absolute; left: 0; top: 8px; font: 14px var(--mono); color: var(--copper); }
+.echo-panel ul.hud { margin-bottom: 14px; }
+.table-wrap { overflow-x: auto; margin: 4px 0 14px; }
+.hud-table { width: 100%; border-collapse: collapse; font-size: 17px; }
+.hud-table th { text-align: left; font: 13px var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--cyan); padding: 8px 12px 8px 0; border-bottom: 1px solid var(--cyan-line); }
+.hud-table td { padding: 9px 12px 9px 0; border-bottom: 1px dashed var(--cyan-line); color: var(--muted); vertical-align: top; }
+.hud-table td:first-child { color: var(--text); font-weight: 600; white-space: nowrap; }
+.hud-table td:nth-child(2) { font-family: var(--mono); font-size: 15px; }
+@media (max-width: 860px) { .echo-grid { grid-template-columns: 1fr; } }
+.echo-grid > * { min-width: 0; }
