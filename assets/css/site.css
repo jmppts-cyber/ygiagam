@@ -435,3 +435,9 @@ ol.hud-ol li::before { content: counter(n, decimal-leading-zero); position: abso
   .nav.open { display: flex; }
   .nav a { padding: 13px 10px; font-size: 14px; }
 }
+
+/* ---------- roadmap lists ---------- */
+.road-h { font: 13px var(--mono); letter-spacing: .2em; text-transform: uppercase; color: var(--text) !important; margin: 10px 0 4px !important; }
+ul.road.done li::before { content: "✓"; color: var(--green); }
+ul.road.wip li::before { content: "▸"; color: var(--copper); }
+ul.road.later li::before { content: "○"; color: var(--muted); }

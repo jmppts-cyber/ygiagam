@@ -11,7 +11,7 @@
   <link rel="icon" href="img/logo/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="icon" href="img/logo/favicon-16.png" sizes="16x16" type="image/png">
   <link rel="apple-touch-icon" href="img/logo/apple-touch-icon.png">
-  <link rel="stylesheet" href="assets/css/site.css?v=b22875f1">
+  <link rel="stylesheet" href="assets/css/site.css?v=587c2c32">
 </head>
 <body>
   <div class="bg-grid" aria-hidden="true"></div>
@@ -75,13 +75,26 @@
         </ul>
       </div>
       <div class="panel reveal echo-panel">
-        <span class="panel-label">03 // Still unverified</span>
-        <ul class="hud">
-          <li>Module dimensions and hole positions are typical published values, not measured.</li>
-          <li>Board height (about 13-14 mm above the base floor) is inferred from the CAD.</li>
-          <li>ESP32 USB-C faces 12 o’clock where the case has no opening.</li>
-          <li>No power-switch opening in the case yet; the battery pocket needs about 52x36.</li>
-          <li>KiCad ERC/DRC not run; board is placed but not routed.</li>
+        <span class="panel-label">03 // Roadmap</span>
+        <p class="road-h">Done</p>
+        <ul class="hud road done">
+          <li>Working prototype built from off-the-shelf modules: ESP32-C3 Super Mini, OLED, micro-SD, USB-C and solar chargers, MT3608 boost</li>
+          <li>Firmware (<span class="mono">text_reader.ino</span>) reads text files from the SD card and pages through them with the three buttons</li>
+          <li>One battery, charged from USB-C or solar</li>
+          <li>Enclosure designed in FreeCAD (<span class="mono">apocalypse_coin_Alpha_Mk_002</span>)</li>
+          <li>The old 1N5819 diode swapped for a P-FET circuit that blocks battery back-feed</li>
+          <li>Two stacked boards merged into one double-sided 67 mm board, with parts placed in KiCad</li>
+        </ul>
+        <p class="road-h">In progress</p>
+        <ul class="hud road wip">
+          <li>Routing the board and running ERC/DRC</li>
+          <li>Measuring the real modules to replace published dimensions</li>
+          <li>Case openings: power switch, the ESP32’s USB-C, and a 52×36 battery pocket</li>
+          <li>Confirming board height against the CAD</li>
+        </ul>
+        <p class="road-h">Later</p>
+        <ul class="hud road later">
+          <li>A fully custom board that replaces the plug-in modules with their own chips</li>
         </ul>
       </div>
       </div>
