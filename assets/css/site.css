@@ -397,3 +397,6 @@ mark.check { background: rgba(227,150,90,.22); color: var(--copper); padding: 0 
 .theme-claudette .note { border-left-color: var(--silver); background: rgba(201,206,214,.05); }
 .theme-claudette .btn.alt { color: var(--silver); border-color: var(--silver); background: rgba(201,206,214,.06); }
 .theme-claudette .btn.alt:hover { background: var(--silver); color: #0b0d10; box-shadow: 0 0 22px rgba(201,206,214,.4); }
+
+/* ---------- Idloodle ---------- */
+.idl-shot { justify-self: center; width: min(420px, 100%); }
