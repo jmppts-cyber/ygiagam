@@ -400,3 +400,4 @@ mark.check { background: rgba(227,150,90,.22); color: var(--copper); padding: 0 
 
 /* ---------- Idloodle ---------- */
 .idl-shot { justify-self: center; width: min(420px, 100%); }
+.mb-logo { display: block; width: min(420px, 100%); height: auto; margin: 4px 0 14px -8px; }
