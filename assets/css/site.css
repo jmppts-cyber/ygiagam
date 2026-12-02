@@ -425,3 +425,13 @@ ol.hud-ol li::before { content: counter(n, decimal-leading-zero); position: abso
 .hud-table td:nth-child(2) { font-family: var(--mono); font-size: 15px; }
 @media (max-width: 860px) { .echo-grid { grid-template-columns: 1fr; } }
 .echo-grid > * { min-width: 0; }
+
+/* ---------- fixes: card art thumbs, 9-item menu ---------- */
+.echo-thumb img { position: absolute; inset: 0; width: 100% !important; height: 100% !important; }
+.nav a { padding: 10px 9px; letter-spacing: .1em; font-size: 13px; }
+@media (max-width: 1180px) {
+  .nav-toggle { display: block; }
+  .nav { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; background: rgba(2,10,15,.98); border-bottom: 1px solid var(--cyan-line); padding: 8px 16px 14px; }
+  .nav.open { display: flex; }
+  .nav a { padding: 13px 10px; font-size: 14px; }
+}
