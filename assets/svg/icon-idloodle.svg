@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80"><polygon points="40,3 72,21.5 72,58.5 40,77 8,58.5 8,21.5" fill="#05121a" stroke="#3fd6e8" stroke-width="1.6"/>
+<polygon points="40,8 67.6,24 67.6,56 40,72 12.4,56 12.4,24" fill="none" stroke="#3fd6e8" stroke-opacity=".3" stroke-width=".8"/><path d="M18 36 H62" stroke="#fff" stroke-width="1.4"/>
+<path d="M40 36 L24 62 M40 36 L56 62" stroke="#fff" stroke-width="1.6" fill="none"/>
+<path d="M40 44 V47 M40 52 V56" stroke="#fff" stroke-width="1.4"/>
+<path d="M33 36 V28 M33 28 l-4 -3 M33 28 l4 -3" stroke="#3fd6e8" stroke-width="1.2" fill="none"/></svg>
