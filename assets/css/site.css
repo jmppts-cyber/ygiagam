@@ -443,3 +443,12 @@ ul.road.wip li::before { content: "▸"; color: var(--copper); }
 ul.road.later li::before { content: "○"; color: var(--muted); }
 @media (max-width: 760px) { .hero h1 .sub { white-space: normal; letter-spacing: .16em; } }
 html, body { overflow-x: clip; } .hero { overflow-x: clip; }
+
+/* ---------- Claudette phone + menu button everywhere ---------- */
+.fold-hero { justify-self: center; width: min(560px, 100%); }
+.fold-hero img { width: 100%; }
+.nav-toggle { display: block !important; }
+.nav { display: none; position: absolute; top: 100%; right: 24px; left: auto; min-width: 260px; flex-direction: column; background: rgba(2,10,15,.98); border: 1px solid var(--cyan-line); padding: 8px 16px 14px; }
+.nav.open { display: flex; }
+.nav a { padding: 12px 10px; font-size: 14px; }
+@media (max-width: 760px) { .nav { left: 0; right: 0; min-width: 0; border-width: 0 0 1px; } }
