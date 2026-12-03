@@ -452,3 +452,8 @@ html, body { overflow-x: clip; } .hero { overflow-x: clip; }
 .nav.open { display: flex; }
 .nav a { padding: 12px 10px; font-size: 14px; }
 @media (max-width: 760px) { .nav { left: 0; right: 0; min-width: 0; border-width: 0 0 1px; } }
+
+/* ---------- menu button on the left ---------- */
+.site-header .nav-toggle { order: -1; margin-left: 0; margin-right: 6px; }
+.nav { left: 24px; right: auto; }
+@media (max-width: 760px) { .nav { left: 0; right: 0; } }
