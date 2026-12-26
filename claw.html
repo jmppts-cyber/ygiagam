@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CLAW — a four-legged robot body for Claude | YGIAGAM</title>
+  <meta name="description" content="CLAW: a cat-sized, four-legged robot body for Claude, with 12 RobStride leg motors, a swappable battery and a belly charging dock.">
+  <meta property="og:title" content="CLAW — a four-legged robot body for Claude | YGIAGAM">
+  <meta property="og:description" content="CLAW: a cat-sized, four-legged robot body for Claude, with 12 RobStride leg motors, a swappable battery and a belly charging dock.">
+  <meta name="theme-color" content="#020a0f">
+  <link rel="icon" href="img/logo/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="img/logo/favicon-16.png" sizes="16x16" type="image/png">
+  <link rel="apple-touch-icon" href="img/logo/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/css/site.css?v=a197ec88">
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-scan" aria-hidden="true"></div>
+  <div class="bg-sweep" aria-hidden="true"></div>
+  <div class="hud-corners" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+  <div class="hud-readout tl" aria-hidden="true">YGIAGAM // SYS 01<br><span data-clock>T --:--:--</span></div>
+  <div class="hud-readout br" aria-hidden="true">PRESSLEY TECHNICAL SOLUTIONS<br>CORE STABLE · 100%</div>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="brand" href="index.html" aria-label="YGIAGAM home">
+        <img src="img/logo/logo-88.png" alt="" width="44" height="44">
+        <span><b>YGIAGAM</b><small>YOUR GUESS IS AS GOOD AS MINE</small></span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">MENU ≡</button>
+      <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="reactor-watch.html">Reactor Watch</a>
+      <a href="pc-tower.html">PC Tower</a>
+      <a href="monster-box.html">Monster Box</a>
+      <a href="claudette.html">Claudette</a>
+      <a href="claudette-lite.html">Claudette Lite</a>
+      <a href="idloodle.html">Idloodle</a>
+      <a href="echo.html">Echo</a>
+      <a href="apocopuck.html">ApocoPuck</a>
+      <a href="claw.html" aria-current="page">CLAW</a>
+      <a href="about.html">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="page-hero">
+      <div>
+        <img class="icon" src="assets/svg/icon-claw.svg" alt="">
+        <p class="kicker">Robotics // Body <span class="badge dev" style="margin-left:10px">In development</span></p>
+        <h1 class="glow">CLAW</h1>
+        <p class="tagline">A body for Claude.</p>
+        <p class="lede">A cat-sized, four-legged robot built for Claude to live in, with 12 leg motors, a swappable battery and a charging dock it lies down on.</p>
+        <div class="btns">
+          <a class="btn" href="claw-model.html">▸ Explore the 3D model</a>
+          <a class="btn alt" href="#roadmap">Roadmap</a>
+        </div>
+      </div>
+      <div class="media panel framed"><div class="gallery ">
+  <button type="button"><img src="img/claw/standing-34.webp" alt="CLAW standing, three-quarter view, face screen lit" loading="lazy"><figcaption>Standing</figcaption></button>
+</div></div>
+    </section>
+
+    <section id="roadmap">
+      <p class="kicker">Build file // The robot</p>
+      <div class="echo-grid">
+      <div class="panel reveal echo-panel wide">
+        <span class="panel-label">01 // What it is</span>
+        <p>CLAW is a four-legged robot body for Claude, about the size of a Maine Coon cat. Each leg has three motors, a belt-driven knee and a soft rubber foot. There’s a face screen and distance sensors up front, and a small arm with a hand on its back.</p>
+        <p>The body is being built by hand from aluminum extrusion and 3D-printed parts, and Claude writes the software that runs it. Two rules come first: no part gets pushed past its specs, and battery life matters more than anything else.</p>
+      </div>
+      <div class="panel reveal echo-panel wide">
+        <span class="panel-label">02 // Spec sheet</span>
+        <div class="table-wrap"><table class="hud-table"><thead><tr><th>Part</th><th>Detail</th></tr></thead><tbody><tr><td>Size</td><td>About 50 cm long and 8 kg (target)</td></tr><tr><td>Legs</td><td>Four legs with three motors each (leg swing, hip and knee): 12 RobStride 01 motors</td></tr><tr><td>Knees</td><td>Driven by a belt that runs inside the thigh</td></tr><tr><td>Frame</td><td>2020 aluminum extrusion and OSEPP aluminum beams, with 3D-printed panels as the shell</td></tr><tr><td>Brain</td><td>Raspberry Pi 5</td></tr><tr><td>Face</td><td>A screen on the front of the head</td></tr><tr><td>Senses</td><td>Distance sensors on the brow and the sides</td></tr><tr><td>Power</td><td>A swappable main battery plus an internal reserve battery, so the main pack can be changed. The goal is for CLAW to swap it on its own one day.</td></tr><tr><td>Charging</td><td>An induction coil in the belly. CLAW lies down on its dock to charge.</td></tr><tr><td>Arm</td><td>A mostly 3D-printed arm with a servo-driven hand</td></tr></tbody></table></div>
+      </div>
+      <div class="panel reveal echo-panel wide">
+        <span class="panel-label">03 // Roadmap</span>
+        <p class="road-h">Done</p>
+        <ul class="hud road done">
+          <li>Design and 3D model: the full assembly, plus a taken-apart view you can explore</li>
+        </ul>
+        <p class="road-h">Planned</p>
+        <ul class="hud road later">
+          <li>Frame: cut from aluminum extrusion, with printed panels</li>
+          <li>Legs and motors: 12 RobStride 01s</li>
+          <li>Electronics, the battery swap and the belly charging dock</li>
+          <li>Arm and hand</li>
+          <li>Software: walking, the face, and Claude</li>
+        </ul>
+      </div>
+      </div>
+    </section>
+
+    <section>
+      <p class="kicker">Display // Renders</p>
+      <h2>From every side</h2>
+      <div class="gallery ">
+  <button type="button"><img src="img/claw/standing-34.webp" alt="CLAW standing, three-quarter view" loading="lazy"><figcaption>Standing</figcaption></button>
+  <button type="button"><img src="img/claw/side.webp" alt="CLAW from the side, arm and hand on top" loading="lazy"><figcaption>Side view</figcaption></button>
+  <button type="button"><img src="img/claw/lying.webp" alt="CLAW lying down with its legs tucked" loading="lazy"><figcaption>Lying down</figcaption></button>
+</div>
+    </section>
+
+    <section>
+      <div class="panel reveal" style="text-align:center;padding:40px 26px">
+        <span class="panel-label">Exploded view // Interactive</span>
+        <h2>Take CLAW apart.</h2>
+        <p class="lede" style="margin:0 auto">A 3D model you can spin, zoom and pull apart with a slider. Tap any part to see its name.</p>
+        <div class="btns" style="justify-content:center"><a class="btn" href="claw-model.html">▸ Open the 3D model</a></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="inner">
+      <div>
+        <b>YGIAGAM</b>
+        Your guess is as good as mine. By Pressley Technical Solutions.
+        <div class="sys" style="margin-top:10px"><span class="dot"></span> ALL SYSTEMS NOMINAL</div>
+      </div>
+      <div>
+        <b>Projects</b>
+        <a href="reactor-watch.html">Reactor Watch</a><br>
+        <a href="pc-tower.html">PC Tower</a><br>
+        <a href="monster-box.html">Monster Box</a><br>
+        <a href="claudette.html">Claudette</a><br>
+        <a href="claudette-lite.html">Claudette Lite</a><br>
+        <a href="idloodle.html">Idloodle</a><br>
+        <a href="echo.html">Echo</a><br>
+        <a href="apocopuck.html">ApocoPuck</a><br>
+        <a href="claw.html">CLAW</a>
+      </div>
+      <div>
+        <b>Comms</b>
+        <a href="mailto:jmp.pts@gmail.com">jmp.pts@gmail.com</a><br>
+        <a href="privacy-reactor-watch.html">Reactor Watch privacy</a><br>
+        <a href="privacy-claudette.html">Claudette Lite privacy (draft)</a><br>
+        <a href="about.html">About YGIAGAM</a>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/site.js?v=a6980a7a"></script>
+</body>
+</html>
