@@ -457,3 +457,9 @@ html, body { overflow-x: clip; } .hero { overflow-x: clip; }
 .site-header .nav-toggle { order: -1; margin-left: 0; margin-right: 6px; }
 .nav { left: 24px; right: auto; }
 @media (max-width: 760px) { .nav { left: 0; right: 0; } }
+
+/* ---------- CLAW phone app screens ---------- */
+.gallery.app { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin-top: 22px; }
+.gallery.app button { height: 340px; width: auto; aspect-ratio: auto; flex: none; background: #0b1a22; }
+.gallery.app button img { height: 100%; width: auto; object-fit: contain; }
+@media (max-width: 760px) { .gallery.app button { height: 300px; } .gallery.app button:has(img[src*="app-drive"]) { height: auto; width: 100%; } .gallery.app button:has(img[src*="app-drive"]) img { width: 100%; height: auto; } }
