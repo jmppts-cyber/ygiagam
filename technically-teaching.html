@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Technically Teaching — VR electronics lessons | YGIAGAM</title>
+  <meta name="description" content="A VR electronics course where you stand on the circuit board, step inside the parts and watch the electrons move. In development.">
+  <meta property="og:title" content="Technically Teaching — VR electronics lessons | YGIAGAM">
+  <meta property="og:description" content="A VR electronics course where you stand on the circuit board, step inside the parts and watch the electrons move. In development.">
+  <meta name="theme-color" content="#020a0f">
+  <link rel="icon" href="img/logo/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="img/logo/favicon-16.png" sizes="16x16" type="image/png">
+  <link rel="apple-touch-icon" href="img/logo/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/css/site.css?v=6fe55f07">
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-scan" aria-hidden="true"></div>
+  <div class="bg-sweep" aria-hidden="true"></div>
+  <div class="hud-corners" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+  <div class="hud-readout tl" aria-hidden="true">YGIAGAM // SYS 01<br><span data-clock>T --:--:--</span></div>
+  <div class="hud-readout br" aria-hidden="true">PRESSLEY TECHNICAL SOLUTIONS<br>CORE STABLE · 100%</div>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="brand" href="index.html" aria-label="YGIAGAM home">
+        <img src="img/logo/logo-88.png" alt="" width="44" height="44">
+        <span><b>YGIAGAM</b><small>YOUR GUESS IS AS GOOD AS MINE</small></span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">MENU ≡</button>
+      <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="reactor-watch.html">Reactor Watch</a>
+      <a href="pc-tower.html">PC Tower</a>
+      <a href="monster-box.html">Monster Box</a>
+      <a href="claudette.html">Claudette</a>
+      <a href="claudette-lite.html">Claudette Lite</a>
+      <a href="idloodle.html">Idloodle</a>
+      <a href="echo.html">Echo</a>
+      <a href="apocopuck.html">ApocoPuck</a>
+      <a href="claw.html">CLAW</a>
+      <a href="technically-teaching.html" aria-current="page">Technically Teaching</a>
+      <a href="about.html">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+
+    <section class="page-hero">
+      <div>
+        <img class="icon" src="assets/svg/icon-vr.svg" alt="">
+        <p class="kicker">Learning // VR <span class="badge dev" style="margin-left:10px">In development</span></p>
+        <h1 class="glow">Technically Teaching</h1>
+        <p class="tagline">Learn electronics from the inside.</p>
+        <p class="lede">A VR course where you stand on the circuit board, step inside the parts and watch the electrons move, with a small hologram teacher beside you.</p>
+        <div class="btns">
+          <a class="btn" href="#lessons">▸ See inside</a>
+          <a class="btn alt" href="#roadmap">Roadmap</a>
+        </div>
+      </div>
+      <div class="media panel framed"><div class="gallery ">
+  <button type="button"><img src="img/technically-teaching/lesson-coil.webp" alt="Standing on a circuit board in front of a giant coil and resistor, with the lesson panel and the hologram teacher" loading="lazy"><figcaption>On the circuit board</figcaption></button>
+</div></div>
+    </section>
+
+    <section id="roadmap">
+      <p class="kicker">Build file // The course</p>
+      <div class="echo-grid">
+      <div class="panel reveal echo-panel wide">
+        <span class="panel-label">01 // What it is</span>
+        <p>This is an electronics course you walk into. Parts that fit on a fingertip are bigger than you are, so you can stand between the plates of a capacitor or inside the silicon of a transistor and see what it does.</p>
+        <p>Every part goes by its real name from the start, and no lesson uses a part before you’ve met it. You hear why an equation is true before you see it. Claude writes the lessons and the app that runs them.</p>
+      </div>
+      <div class="panel reveal echo-panel wide">
+        <span class="panel-label">02 // The course</span>
+        <p>The plan is 56 short lessons in four sections.</p>
+        <div class="table-wrap"><table class="hud-table"><thead><tr><th>Section</th><th>What’s in it</th></tr></thead><tbody><tr><td>1. The basics</td><td>11 lessons. Resistor, capacitor, coil, diode, LED, transistor, batteries, fuses and switches, plus reading a schematic and using a meter. No math yet.</td></tr><tr><td>2. Math and laws</td><td>5 lessons. Ohm’s law, Watt’s law, Kirchhoff’s laws, series and parallel, and an intro to logic, all on small real circuits.</td></tr><tr><td>3. Complex parts</td><td>34 lessons. Chips, MOSFETs, relays, transformers, motors, the 555 timer, screens and sensors. Ten of them are on real logic chips.</td></tr><tr><td>4. Advanced math</td><td>6 lessons. Capacitors and coils in circuits, reactance, the quadratic, and why a circuit rings.</td></tr></tbody></table></div>
+      </div>
+      <div class="panel reveal echo-panel wide">
+        <span class="panel-label">03 // Roadmap</span>
+        <p class="road-h">Done</p>
+        <ul class="hud road done">
+          <li>One full lesson, on why a circuit rings, running on a Meta Quest 3</li>
+          <li>The outline for all 56 lessons</li>
+          <li>The hologram teacher’s design</li>
+        </ul>
+        <p class="road-h">In progress</p>
+        <ul class="hud road wip">
+          <li>The inventor’s lab, where the course begins</li>
+          <li>The first lessons of section 1, starting with terminology and the resistor</li>
+        </ul>
+        <p class="road-h">Planned</p>
+        <ul class="hud road later">
+          <li>A voice for the teacher, with the words still on screen</li>
+          <li>Asking her questions out loud</li>
+          <li>The rest of section 1, then sections 2, 3 and 4</li>
+        </ul>
+      </div>
+      </div>
+    </section>
+
+    <section>
+      <p class="kicker">Lessons // The plan</p>
+      <h2>You’ll do things</h2>
+      <div class="features">
+        <div class="panel reveal feature"><span class="num">01</span><h3>Hands on the circuit</h3><p>You’ll wire it, turn the knob, swap the resistor and watch the current change. Overload it and you’ll see the fuse blow.</p></div>
+        <div class="panel reveal feature"><span class="num">02</span><h3>Math with a point</h3><p>Every letter will be a volt, an amp or a part, and every answer will decide something, like which resistor an LED needs.</p></div>
+        <div class="panel reveal feature"><span class="num">03</span><h3>Read the real thing</h3><p>Each part’s lesson will end with how to read its markings, from color bands to chip numbers.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <p class="kicker">Opening scene // In progress</p>
+      <h2>It starts in the lab</h2>
+      <p class="lede">The course will open in an inventor’s lab, packed with strange machines, tools and parts. What happens in there is a surprise.</p>
+      <div class="gallery" style="margin-top:22px">
+  <button type="button"><img src="img/technically-teaching/lab.webp" alt="A cluttered inventor’s lab with a glowing machine hanging from the ceiling over a workbench covered in circuit boards" loading="lazy"><figcaption>The lab</figcaption></button>
+  <button type="button"><img src="img/technically-teaching/lab-machines.webp" alt="The machine side of the lab, with a metal lathe, a wall of colored screw bins and coils of wire on the floor" loading="lazy"><figcaption>The machine side</figcaption></button>
+  <button type="button"><img src="img/technically-teaching/lab-scopes.webp" alt="A workbench with six different oscilloscopes under shelves of jars" loading="lazy"><figcaption>The scope bench</figcaption></button>
+  <button type="button"><img src="img/technically-teaching/lab-printers.webp" alt="A bench of 3D printers under a pegboard of tools and a row of filament spools" loading="lazy"><figcaption>The 3D printers</figcaption></button>
+</div>
+    </section>
+
+    <section id="lessons">
+      <p class="kicker">Display // In the headset</p>
+      <h2>Inside the lessons</h2>
+      <div class="gallery ">
+  <button type="button"><img src="img/technically-teaching/lesson-coil.webp" alt="Standing on a circuit board in front of a giant coil and resistor" loading="lazy"><figcaption>Inside a coil’s field</figcaption></button>
+  <button type="button"><img src="img/technically-teaching/transistor.webp" alt="Inside a transistor: silicon atoms joined by bonds, with orange rings for holes and blue dots for electrons" loading="lazy"><figcaption>Inside a transistor</figcaption></button>
+  <button type="button"><img src="img/technically-teaching/capacitor.webp" alt="Between the plates of a capacitor, with charge on both sides" loading="lazy"><figcaption>Inside a capacitor</figcaption></button>
+  <button type="button"><img src="img/technically-teaching/ringing.webp" alt="A gold spiral shrinking into the distance beside a fading blue wave" loading="lazy"><figcaption>The shape of ringing</figcaption></button>
+  <button type="button" data-full="img/technically-teaching/teacher.webp"><img src="img/technically-teaching/teacher-thumb.webp" alt="The hologram teacher, a woman in glasses, explaining with her hands" loading="lazy"><figcaption>Your teacher</figcaption></button>
+</div>
+      <p class="note" style="margin-top:22px">These pictures are drawn by the lesson software on a computer. Atoms, electrons and speeds aren’t to scale, and the lessons say so.</p>
+    </section>
+
+  
+  </main>
+
+  <footer class="site-footer">
+    <div class="inner">
+      <div>
+        <b>YGIAGAM</b>
+        Your guess is as good as mine. By Pressley Technical Solutions.
+        <div class="sys" style="margin-top:10px"><span class="dot"></span> ALL SYSTEMS NOMINAL</div>
+      </div>
+      <div>
+        <b>Projects</b>
+        <a href="reactor-watch.html">Reactor Watch</a><br>
+        <a href="pc-tower.html">PC Tower</a><br>
+        <a href="monster-box.html">Monster Box</a><br>
+        <a href="claudette.html">Claudette</a><br>
+        <a href="claudette-lite.html">Claudette Lite</a><br>
+        <a href="idloodle.html">Idloodle</a><br>
+        <a href="echo.html">Echo</a><br>
+        <a href="apocopuck.html">ApocoPuck</a><br>
+        <a href="claw.html">CLAW</a><br>
+        <a href="technically-teaching.html">Technically Teaching</a>
+      </div>
+      <div>
+        <b>Comms</b>
+        <a href="mailto:jmp.pts@gmail.com">jmp.pts@gmail.com</a><br>
+        <a href="privacy-reactor-watch.html">Reactor Watch privacy</a><br>
+        <a href="privacy-claudette.html">Claudette Lite privacy (draft)</a><br>
+        <a href="about.html">About YGIAGAM</a>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/site.js?v=a6980a7a"></script>
+</body>
+</html>
